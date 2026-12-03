@@ -136,6 +136,7 @@ func fix72727(a, b int) {
 		a-42,
 		// want "if statement can be modernized using max"
 		b)
+	print(o)
 }
 
 type myfloat float64
