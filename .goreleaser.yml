@@ -10,36 +10,10 @@ builds:
     ldflags: -s -w -X main.version={{.Version}} -X main.commit={{.ShortCommit}} -X main.date={{.Date}}
     env:
       - CGO_ENABLED=0
-    goos:
-      - darwin
-      - windows
-      - linux
-      - freebsd
-      - netbsd
-      - illumos
-    goarch:
-      - amd64
-      - arm64
-      - arm
-      - 386
-      - ppc64le
-      - s390x
-      - mips64
-      - mips64le
-      - riscv64
-      - loong64
-    goarm:
-      - 6
-      - 7
-    gomips:
-      - hardfloat
-    ignore:
-      - goos: darwin
-        goarch: 386
-      # Deprecated in go1.25, Removed in go1.26
-      # https://go.dev/doc/go1.25#windows
-      - goos: windows
-        goarch: arm
+    targets:
+      - darwin_arm64
+      - linux_amd64
+      - linux_arm64
 
 sboms:
   - id: archive
