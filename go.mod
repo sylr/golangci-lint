@@ -153,7 +153,7 @@ require (
 	golang.org/x/mod v0.43.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.50.0
-	golang.org/x/tools v0.53.0
+	golang.org/x/tools v0.53.1-0.20261203032326-81fb305b770e
 	honnef.co/go/tools v0.8.2
 	mvdan.cc/gofumpt v0.12.0
 	mvdan.cc/unparam v0.0.0-20261102141913-394cd0a56cd5
